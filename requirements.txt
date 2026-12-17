@@ -1,0 +1,6 @@
+pandas>=3.0
+plotly>=6.0
+kaleido>=1.0
+scipy>=1.14
+statsmodels>=0.14
+streamlit>=1.40
